@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+@layer components {
+  .lab-card {
+    @apply rounded-xl border border-sand-300 bg-sand-50 shadow-sm transition-colors dark:border-lab-border dark:bg-lab-surface;
+  }
+
+  .lab-input {
+    @apply w-full rounded-lg border border-sand-300 bg-white px-3 py-2 text-sm text-olive-900 placeholder:text-olive-400 focus:border-olive-600 focus:outline-none focus:ring-2 focus:ring-olive-600/20 dark:border-lab-border dark:bg-lab-dark dark:text-sand-100 dark:focus:border-olive-400 dark:focus:ring-olive-400/20;
+  }
+
+  .lab-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-olive-600 px-4 py-2 text-sm font-medium text-sand-50 transition-colors hover:bg-olive-700 focus:outline-none focus:ring-2 focus:ring-olive-600/30 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-olive-500 dark:hover:bg-olive-400 dark:text-lab-dark;
+  }
+
+  .lab-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-sand-300 bg-white px-4 py-2 text-sm font-medium text-olive-800 transition-colors hover:bg-sand-200/70 focus:outline-none focus:ring-2 focus:ring-olive-600/20 disabled:cursor-not-allowed disabled:opacity-50 dark:border-lab-border dark:bg-lab-dark dark:text-sand-100 dark:hover:bg-lab-border/60;
+  }
+}
